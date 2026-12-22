@@ -1,0 +1,6 @@
+build/
+sdkconfig
+sdkconfig.old
+tests/test_bridge
+*.exe
+*.o

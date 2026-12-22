@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RealDashCAN version="2">
+  <frames>
+    <frame id="0x500" readOnly="true" timeout="1000">
+      <value name="Bridge: Input 1" offset="0" startbit="0" bitcount="1"></value>
+      <value name="Bridge: Input 2" offset="0" startbit="1" bitcount="1"></value>
+      <value name="Bridge: Input 3" offset="0" startbit="2" bitcount="1"></value>
+      <value name="Bridge: Input 4" offset="0" startbit="3" bitcount="1"></value>
+      <value name="Bridge: Input 5" offset="0" startbit="4" bitcount="1"></value>
+      <value name="Bridge: Input 6" offset="0" startbit="5" bitcount="1"></value>
+      <value name="Bridge: Input 7" offset="0" startbit="6" bitcount="1"></value>
+      <value name="Bridge: Input 8" offset="0" startbit="7" bitcount="1"></value>
+      <value name="Bridge: Level sender short" offset="1" startbit="0" bitcount="1"></value>
+      <value name="Bridge: Level sender open" offset="1" startbit="1" bitcount="1"></value>
+      <value name="Bridge: Level %" offset="2" length="1"></value>
+      <value name="Bridge: Counter" offset="7" length="1"></value>
+    </frame>
+  </frames>
+</RealDashCAN>

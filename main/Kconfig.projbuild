@@ -1,0 +1,18 @@
+menu "CAN input bridge"
+
+config BRIDGE_SELF_TEST
+    bool "CAN self test (no transceiver, no second node)"
+    default y
+    help
+        The TWAI controller receives its own frames and needs no ACK.
+        Jumper the TX and RX pins together. Turn off for a real bus.
+
+config BRIDGE_CAN_TX_GPIO
+    int "CAN TX GPIO"
+    default 21
+
+config BRIDGE_CAN_RX_GPIO
+    int "CAN RX GPIO"
+    default 22
+
+endmenu
